@@ -1,0 +1,21 @@
+/* xl */
+@media (max-width: 1280px) {
+    .guilherme{
+        background-image: url(/imgs/notebook.jpg);
+    }
+}
+
+
+/* md */
+@media (max-width: 768px) {
+    .guilherme{
+        background-image: url(imgs/tablet.jpg);
+    }
+}
+
+/* xs */
+@media (max-width: 475px) {
+    .guilherme{
+        background-image: url(imgs/smartphone.jpg);
+    }
+}
